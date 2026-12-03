@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuzen Labs — Founders</title>
+    <meta name="description" content="Meet the founders of Fuzen Labs — Sujay and Charan. Building our first product, launching soon.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter for sleek editorial typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        charcoal: '#121212',
+                        surface: '#1A1A1A',
+                        accent: '#5B3DF5',
+                        accentSoft: '#8A75FF',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom styles for editorial typography and subtle depth */
+        body {
+            background-color: #121212;
+            color: #F4F4F5;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Oversized edge-to-edge FOUNDERS typography inspired by reference */
+        .hero-founders-text {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 400;
+            font-size: clamp(3.5rem, 15.6vw, 15rem);
+            line-height: 0.88;
+            letter-spacing: -0.03em;
+            color: #EAEAEA;
+            user-select: none;
+        }
+
+        /* Hand-drawn style oval highlight around "Meet" */
+        .hand-drawn-oval {
+            position: relative;
+            display: inline-block;
+        }
+
+        /* Subtle image container depth */
+        .founder-photo-frame {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
+        }
+
+        /* Ensure photo preserves natural composition without awkward cropping */
+        .founder-photo-img {
+            width: 100%;
+            height: auto;
+            max-height: 620px;
+            object-fit: cover;
+            object-position: center 20%;
+        }
+    </style>
+</head>
+<body class="bg-charcoal text-zinc-100 min-h-screen flex flex-col justify-between selection:bg-accent selection:text-white">
+
+    <!-- Top Navigation / Header with Fuzen Labs Logo -->
+    <header class="w-full max-w-6xl mx-auto px-6 sm:px-10 pt-8 pb-4 flex flex-wrap items-center justify-between gap-4">
+        <a href="#" class="inline-flex items-center gap-3.5 group focus:outline-none">
+            <!-- Logo Container: Sleek dark-glass badge with crisp logo rendering -->
+            <div class="bg-white px-4 py-2 rounded-xl shadow-lg ring-1 ring-white/15 transition-transform duration-300 group-hover:scale-[1.02] flex items-center justify-center">
+                <img 
+                    id="brand-logo"
+                    src="logo.png" 
+                    alt="Fuzen Labs" 
+                    class="h-7 sm:h-9 w-auto max-w-[160px] object-contain block"
+                >
+            </div>
+        </a>
+
+        <!-- Subtle Status Pill -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-white/10 text-xs sm:text-sm text-zinc-300 tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+            <span>First Product — Launching Soon</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="w-full flex-grow flex flex-col justify-center py-6 sm:py-10">
+        
+        <!-- Oversized Editorial "FOUNDERS" Heading -->
+        <section aria-label="Founders Heading" class="w-full overflow-hidden mb-6 sm:mb-10">
+            <div class="max-w-7xl mx-auto px-2 sm:px-6 text-center">
+                <h1 class="hero-founders-text uppercase tracking-tight">
+                    FOUNDERS
+                </h1>
+            </div>
+        </section>
+
+        <!-- Wide Founders Portrait + Overlapping Editorial Callout -->
+        <section class="w-full max-w-5xl mx-auto px-6 sm:px-10">
+            <div class="relative flex flex-col lg:block">
+                
+                <!-- Photo Container (Preserves real appearance of both founders together) -->
+                <div class="w-full lg:w-[74%] rounded-2xl overflow-hidden border border-white/15 founder-photo-frame bg-surface">
+                    <img 
+                        id="founders-photo"
+                        src="founders.jpg" 
+                        alt="Sujay and Charan, Co-founders of Fuzen Labs" 
+                        class="founder-photo-img block"
+                        loading="eager"
+                    >
+                </div>
+
+                <!-- Overlapping Editorial Tagline (Inspired by reference image) -->
+                <div class="mt-6 lg:mt-0 lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs z-10">
+                    <div class="inline-block bg-charcoal/80 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none rounded-xl">
+                        <p class="font-display text-2xl sm:text-3xl font-light text-white tracking-tight leading-snug">
+                            <span class="hand-drawn-oval px-2 py-0.5">
+                                Meet
+                                <!-- Hand-drawn style SVG oval ring -->
+                                <svg class="absolute inset-0 w-full h-full pointer-events-none text-zinc-400/75" viewBox="0 0 120 50" fill="none" preserveAspectRatio="none">
+                                    <ellipse cx="60" cy="25" rx="56" ry="20" stroke="currentColor" stroke-width="1.2" transform="rotate(-4 60 25)" />
+                                </svg>
+                            </span>
+                            The Founders
+                        </p>
+                        <p class="mt-1.5 text-sm sm:text-base font-medium text-accentSoft tracking-wide pl-1">
+                            Building what’s next at Fuzen Labs
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Concise Company Intro Banner -->
+            <div class="mt-10 sm:mt-14 pt-8 border-t border-white/10 max-w-2xl">
+                <p class="text-base sm:text-lg text-zinc-300 leading-relaxed font-light">
+                    Fuzen Labs is building its first product—focused on thoughtful engineering, clean design, and practical utility. We are currently in active development and launching soon.
+                </p>
+            </div>
+
+            <!-- Two-Column Founders Profiles -->
+            <div class="mt-12 sm:mt-16 grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-14 pb-12">
+                
+                <!-- Founder 1: Sujay -->
+                <article class="group p-6 sm:p-8 rounded-2xl bg-surface/60 border border-white/10 hover:border-white/20 transition-colors">
+                    <div class="flex items-start gap-4">
+                        <!-- Minimal Editorial Arrow Icon -->
+                        <span class="mt-1.5 text-accentSoft transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+                            </svg>
+                        </span>
+                        <div>
+                            <h2 class="font-display text-2xl sm:text-3xl font-medium text-white tracking-tight">
+                                Sujay
+                            </h2>
+                            <p class="mt-1 text-xs sm:text-sm font-medium uppercase tracking-widest text-accentSoft">
+                                Founder and CEO
+                            </p>
+                            <p class="mt-4 text-sm sm:text-base text-zinc-400 leading-relaxed font-light">
+                                Leading product vision, architecture, and strategic direction as Fuzen Labs crafts its debut release.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Founder 2: Charan -->
+                <article class="group p-6 sm:p-8 rounded-2xl bg-surface/60 border border-white/10 hover:border-white/20 transition-colors">
+                    <div class="flex items-start gap-4">
+                        <!-- Minimal Editorial Arrow Icon -->
+                        <span class="mt-1.5 text-accentSoft transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+                            </svg>
+                        </span>
+                        <div>
+                            <h2 class="font-display text-2xl sm:text-3xl font-medium text-white tracking-tight">
+                                Charan
+                            </h2>
+                            <p class="mt-1 text-xs sm:text-sm font-medium uppercase tracking-widest text-accentSoft">
+                                Co-founder &amp; Manager
+                            </p>
+                            <p class="mt-4 text-sm sm:text-base text-zinc-400 leading-relaxed font-light">
+                                Overseeing operations, execution, and day-to-day momentum to bring Fuzen Labs’ first product to life.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="w-full border-t border-white/10 py-8 px-6 sm:px-10">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-zinc-500">
+            <p>&copy; <span id="year"></span> Fuzen Labs. All rights reserved.</p>
+            <p class="text-zinc-400">First Product — Launching Soon</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current copyright year cleanly without external dependencies
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Automatically try common image filenames/extensions (.png, .jpg, .jpeg, .webp)
+        // so the user's uploaded files display cleanly without broken image icons.
+        function attachSmartImageLoader(imgEl, candidates, fallbackSvg) {
+            let index = 0;
+            imgEl.onerror = function () {
+                index++;
+                if (index < candidates.length) {
+                    imgEl.src = candidates[index];
+                } else {
+                    imgEl.onerror = null;
+                    imgEl.src = fallbackSvg;
+                }
+            };
+        }
+
+        const logoFallback = "data:image/svg+xml;utf8," + encodeURIComponent(
+            `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="36" viewBox="0 0 160 36">
+                <rect width="160" height="36" rx="6" fill="#ffffff"/>
+                <circle cx="20" cy="18" r="7" fill="#5B3DF5"/>
+                <text x="36" y="23" font-family="Inter, sans-serif" font-weight="700" font-size="15" letter-spacing="1.2" fill="#121212">FUZEN LABS</text>
+            </svg>`
+        );
+
+        const photoFallback = "data:image/svg+xml;utf8," + encodeURIComponent(
+            `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+                <defs>
+                    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#1E1E22"/>
+                        <stop offset="100%" stop-color="#141416"/>
+                    </linearGradient>
+                </defs>
+                <rect width="1200" height="750" fill="url(#bg)"/>
+                <circle cx="480" cy="310" r="68" fill="#2A2A30"/>
+                <path d="M370 520 C370 430, 590 430, 590 520" fill="#2A2A30"/>
+                <circle cx="720" cy="310" r="68" fill="#32323A"/>
+                <path d="M610 520 C610 430, 830 430, 830 520" fill="#32323A"/>
+                <text x="600" y="620" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" fill="#A1A1AA" letter-spacing="1">Upload founders.jpg to repository root</text>
+            </svg>`
+        );
+
+        attachSmartImageLoader(
+            document.getElementById('brand-logo'),
+            ['logo.png', 'logo.jpg', 'logo.webp', 'logo.svg', 'fuzen-labs-logo.png', 'fuzen-labs-logo.webp'],
+            logoFallback
+        );
+
+        attachSmartImageLoader(
+            document.getElementById('founders-photo'),
+            ['founders.jpg', 'founders.jpeg', 'founders.png', 'founders.webp', 'founders-together.jpg', 'founders-together.webp'],
+            photoFallback
+        );
+    </script>
+</body>
+</html>
